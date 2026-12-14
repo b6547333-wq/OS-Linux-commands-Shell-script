@@ -43,22 +43,27 @@ s.n. dasgupta
 cat < file1
 ## OUTPUT
 
+<img width="456" height="110" alt="image" src="https://github.com/user-attachments/assets/2b35641a-6745-49c3-a52d-572e0c76ec1c" />
 
 
 cat < file2
 ## OUTPUT
+<img width="456" height="110" alt="image" src="https://github.com/user-attachments/assets/17005d93-1da9-40f9-bc5d-c1055d038067" />
 
 
 # Comparing Files
 cmp file1 file2
 ## OUTPUT
+<img width="481" height="44" alt="image" src="https://github.com/user-attachments/assets/a623cef3-9191-41aa-8618-ba5f9a54992a" />
  
 comm file1 file2
  ## OUTPUT
+<img width="481" height="198" alt="image" src="https://github.com/user-attachments/assets/b8bda923-11fd-4cae-8a19-84d6fa0fb083" />
 
  
 diff file1 file2
 ## OUTPUT
+<img width="481" height="198" alt="image" src="https://github.com/user-attachments/assets/f4a80278-27af-46c0-b905-d90f47e38820" />
 
 
 #Filters
@@ -83,16 +88,19 @@ cat > file22
 cut -c1-3 file11
 ## OUTPUT
 
+<img width="497" height="54" alt="image" src="https://github.com/user-attachments/assets/6c534bc3-b01a-4189-9853-1be57d1f2611" />
 
 
 
 cut -d "|" -f 1 file22
 ## OUTPUT
+<img width="531" height="75" alt="image" src="https://github.com/user-attachments/assets/b4815b2e-a11d-4613-8f11-faa646463942" />
 
 
 
 cut -d "|" -f 2 file22
 ## OUTPUT
+<img width="531" height="75" alt="image" src="https://github.com/user-attachments/assets/2d66bcc3-efa1-4baf-a992-df792f3de09a" />
 
 
 cat < newfile 
@@ -107,39 +115,46 @@ hello world
  
 grep Hello newfile 
 ## OUTPUT
+<img width="531" height="42" alt="image" src="https://github.com/user-attachments/assets/428c24ec-16b0-4ffa-96ea-af74547caf85" />
 
 
 
 grep hello newfile 
 ## OUTPUT
+<img width="531" height="42" alt="image" src="https://github.com/user-attachments/assets/bd7417cb-9480-42d9-969b-a900111815df" />
 
 
 
 
 grep -v hello newfile 
 ## OUTPUT
+<img width="531" height="42" alt="image" src="https://github.com/user-attachments/assets/efba8c0d-74a9-4d4c-96e5-625a24b63b05" />
 
 
 
 cat newfile | grep -i "hello"
 ## OUTPUT
+<img width="597" height="57" alt="image" src="https://github.com/user-attachments/assets/db521cbc-7ebc-401e-b176-2ed7524ab349" />
 
 
 
 
 cat newfile | grep -i -c "hello"
 ## OUTPUT
+<img width="630" height="49" alt="image" src="https://github.com/user-attachments/assets/f414dbff-031c-4513-a173-39e1a697adfc" />
 
 
 
 
 grep -R ubuntu /etc
 ## OUTPUT
+<img width="630" height="142" alt="image" src="https://github.com/user-attachments/assets/b3248b06-a558-491d-8654-b3edc744de6a" />
 
 
 
 grep -w -n world newfile   
 ## OUTPUT
+<img width="630" height="59" alt="image" src="https://github.com/user-attachments/assets/eebc401c-3778-4f69-907d-bd97f8d6dc77" />
 
 
 cat < newfile 
@@ -163,59 +178,71 @@ Linux is best in this World
  ```
 egrep -w 'Hello|hello' newfile 
 ## OUTPUT
+<img width="630" height="59" alt="image" src="https://github.com/user-attachments/assets/471b5e93-d2a6-4ecb-af27-49603b1384d7" />
 
 
 
 egrep -w '(H|h)ello' newfile 
 ## OUTPUT
+<img width="630" height="59" alt="image" src="https://github.com/user-attachments/assets/4962ca82-c0f5-453b-8e2b-1109e722f824" />
 
 
 
 egrep -w '(H|h)ell[a-z]' newfile 
 ## OUTPUT
+<img width="630" height="59" alt="image" src="https://github.com/user-attachments/assets/bb9ca1fa-6b23-4c3b-a6b5-68de9e95db61" />
 
 
 
 
 egrep '(^hello)' newfile 
 ## OUTPUT
+<img width="630" height="37" alt="image" src="https://github.com/user-attachments/assets/088ea41a-b9f7-4934-b0e4-b5bcea46e4f5" />
 
 
 
 egrep '(world$)' newfile 
 ## OUTPUT
+<img width="630" height="58" alt="image" src="https://github.com/user-attachments/assets/6252bd13-168f-4f40-89ea-e8a68e26ec1e" />
 
 
 
 egrep '(World$)' newfile 
 ## OUTPUT
+<img width="630" height="42" alt="image" src="https://github.com/user-attachments/assets/4ba5eeb4-8442-407e-b7ae-124169245ebe" />
 
 
 egrep '((W|w)orld$)' newfile 
 ## OUTPUT
+<img width="630" height="73" alt="image" src="https://github.com/user-attachments/assets/a93583e9-192a-4dd4-91cd-7b6e2b7cc3a1" />
 
 
 
 egrep '[1-9]' newfile 
 ## OUTPUT
+<img width="630" height="44" alt="image" src="https://github.com/user-attachments/assets/388d1a60-32b2-4a60-9819-ccc892b76ba1" />
 
 
 
 egrep 'Linux.*world' newfile 
 ## OUTPUT
+<img width="630" height="42" alt="image" src="https://github.com/user-attachments/assets/83170283-239b-406a-82f3-51fdbdbb3858" />
 
 
 egrep 'Linux.*World' newfile 
 ## OUTPUT
+<img width="630" height="42" alt="image" src="https://github.com/user-attachments/assets/d46dc4ff-b2d7-458a-9e31-c34b3de3d919" />
 
 
 egrep l{2} newfile
 ## OUTPUT
+<img width="630" height="58" alt="image" src="https://github.com/user-attachments/assets/323ae86f-2ec0-418a-a0ab-d0d2e4a12180" />
 
 
 
 egrep 's{1,2}' newfile
 ## OUTPUT 
+<img width="630" height="77" alt="image" src="https://github.com/user-attachments/assets/15709e6d-3ae5-4dea-b6ff-b3d5b28ae324" />
 
 
 cat > file23
@@ -234,21 +261,25 @@ cat > file23
 
 sed -n -e '3p' file23
 ## OUTPUT
+<img width="889" height="44" alt="image" src="https://github.com/user-attachments/assets/dadf3629-91eb-4b12-8cec-b986e56c2567" />
 
 
 
 sed -n -e '$p' file23
 ## OUTPUT
+<img width="889" height="44" alt="image" src="https://github.com/user-attachments/assets/3fdff38c-1d7e-4de4-9576-a79c615bc5d0" />
 
 
 
 sed  -e 's/Ram/Sita/' file23
 ## OUTPUT
+<img width="940" height="169" alt="image" src="https://github.com/user-attachments/assets/ea854f73-aef7-4ff5-873a-69ae539482db" />
 
 
 
 sed  -e '2s/Ram/Sita/' file23
 ## OUTPUT
+<img width="950" height="169" alt="image" src="https://github.com/user-attachments/assets/25da773a-8b85-4227-8397-5786f2932b40" />
 
 
 
